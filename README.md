@@ -89,7 +89,7 @@ I specialize in architecting scalable web ecosystems, government/enterprise port
 
 ---
 
-### 🏆 GitHub Summary & Achievements
+### 🏆 GitHub Summary & Contribution Timeline
 
 <p align="center">
   <picture>
@@ -98,9 +98,10 @@ I specialize in architecting scalable web ecosystems, government/enterprise port
     <img alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fadhil30-0211&theme=default" width="100%" />
   </picture>
 </p>
+
 ---
 
-### 📊 GitHub Analytics & Activity Graph
+### 📊 GitHub Analytics & Consistency
 
 <p align="center">
   <picture>
@@ -120,14 +121,6 @@ I specialize in architecting scalable web ecosystems, government/enterprise port
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=fadhil30-0211&theme=tokyonight&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=fadhil30-0211&theme=default&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&background=FFFFFF" />
     <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fadhil30-0211&theme=default&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&background=FFFFFF" width="65%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=fadhil30-0211&theme=tokyo-night&hide_border=true&area=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=fadhil30-0211&theme=github-compact&hide_border=true&area=true" />
-    <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=fadhil30-0211&theme=github-compact&hide_border=true&area=true" width="100%" />
   </picture>
 </p>
 
